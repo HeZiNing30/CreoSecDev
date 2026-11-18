@@ -1,0 +1,28 @@
+#
+CreoMenuExample
+CreoMenuExample
+#
+MainMenu
+MainMenu
+#
+MainMenuItem
+MainMenuItem
+#
+MainMenuItemtips
+MainMenuItemtips
+#
+SolidSize %0s %1s %2s
+length: %0s  width: %1s height: %2s
+#
+SelfWarning
+TestFail
+#
+SelfAccess
+TestSuccess
+#
+NotSolid
+NotSolid %0s
+#
+Test %0s %1s
+name: %0s type: %1s
+#
