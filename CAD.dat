@@ -1,7 +1,7 @@
 name   CAD
 startup dll
-exec_file D:\learn&summary\CreoSecDevelopment\practice0711\x64\Debug\practice0711.dll
-text_dir D:\learn&summary\CreoSecDevelopment\practice0711\
+exec_file //dll地址
+text_dir //text文件夹地址
 allow_stop true
 delay_start false
 end
